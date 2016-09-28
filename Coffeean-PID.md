@@ -1,1 +1,0 @@
-Coffeean PID is a simple templerature and relay controller for Rancilio Silvia V3.
